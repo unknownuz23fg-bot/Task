@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container { /* 이미지위에 텍스트 위치 설정*/
+  position: relative; /*릴레이티브는 대충 내 기준 위치 대충 정해도 됨,앱솔루트는 정확한 위치 기재해줘야됨*/
+  text-align: center;
+  color: white;
+    }
+    
+.centered { /*이미지 위 텍스트가 가운데에 위치함*/
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+ }
+  .logo {
+  position: absolute;
+  top: 8px;
+  left: 20px;
+ }
+
+ 
+ p{
+ font-size:150px;
+ font-weight:500;
+ font-family:'Noto Sans HK Black'
+}
+
+.subtitle{
+  position:absolute;
+  left:160px;
+  font: size 80px;
+  font-family:'Noto Sans HK Black'
+  
+  
+}
+img{
+   border-radius: 20px;
+
+}
+.link{
+position:absolute;
+top: 8px;
+left: 1000px;
+}
+.link2{
+position:absolute;
+top: 8px;
+left: 1100px;
+
+}
+
+.link3{
+position:absolute;
+top: 8px;
+left: 1200px;
+
+}
+
+.link4{
+position:absolute;
+top: 8px;
+left: 1300px;
+
+}
+
+.link5{
+position:absolute;
+top: 8px;
+left: 1400px;
+
+}
+
+
+.box{                            /*div코드를 이용한 박스 클래스 하나를 만듦, 포지션 값을 앱솔루트로 줘서
+                                 정확한 위치값을 주고 크기와 래디우스 값을 줌 그리고 복사,*/
+position:absolute;
+  left: 200px;   
+  width: 380px;  
+  height: 500px;  
+  background-color: rgb(255, 255, 255);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ .box2{
+position:absolute;
+  left: 200px;   
+  width: 1100px;  
+  height: 400px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px; 
+  display: flex;
+  } 
+ .box3{
+position:absolute;
+  left: 0px;   
+  top:350px;
+  width: 1100px;  
+  height: 250px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px;
+  display:flex;
+}
+.footer {
+  width: 100%;
+  text-align: center;
+  margin-top: 50px;
+}
+.footer img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+a {
+  color: inherit;           
+  text-decoration: none;    
+}
+.krfoodimg{
+ margin-right: 100px; 
+}
+.title{
+font-size:24px;
+
+}
+.p3{
+font-size:20px;
+margin-right:20px;
+}
+.box4{                           
+position:absolute;
+  left: 30px;
+  top: 450px;  
+  width: 200px;  
+  height: 65px;  
+  background-color: rgb(224, 224, 224);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ 
+.box5{                           
+position:absolute;
+  left: 295px;
+  top: 450px;  
+  width: 200px;  
+  height: 65px;  
+  background-color: rgb(224, 224, 224);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ .box6{                           
+position:absolute;
+  left: 580px;
+  top: 450px;  
+  width: 200px;  
+  height: 65px;  
+  background-color: rgb(224, 224, 224);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ .box7{                           
+position:absolute;
+  left: 850px;
+  top: 450px;  
+  width: 200px;  
+  height: 65px;  
+  background-color: rgb(224, 224, 224);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ h3{
+ text-align:center;
+ font-size:20px;
+ 
+ }
+ .isolated {
+  all: unset; /* 모든 상속, 브라우저 기본값 제거 */
+  position:absolute;
+  right: -225px;
+  width:140%;
+  top:600px;
+ }
+</style>
+<body>
+    <div class="container">
+  <img src ="task/foodSumnail.jpg"  style="width:100%;">
+
+  <div class="centered"><p>~懂味兒~</p></div>
+   <div class="logo"><b><a href='index.html'>🍙맛잘알</b>
+ 
+  </div>
+ <div class="link"><a href='map.html'><span title="상일동 맛집 지도!">상맛도</span></a></div>
+    <div class="link2"><a href='food.html'><span title="메뉴별 맛집 매장!">메맛매</span></a></div>
+     <div class="link3"><a href='recommand.html'><span title="메뉴별 맛집 매장!">제맛집</span></a></div>
+      <div class="link4"><a href='foodcollabo.html'><span title="메뉴별 맛집 매장!">식조합</span></a></div>
+       <div class="link5"><a href='tasteway.html'><span title="메뉴별 맛집 매장!">맛먹방</span></a></div>
+</div>
+<div><br><br><div class = "box"><h2>맛있는 음식 조합(아보카도)</h2></div><br><br><br><br>
+<div class = "box2"><img src = "task/Avocado.png" width = "300px"  height = "400px "class = "krfoodimg">
+    <div clss = "title"><h2>아보카도+간장+와사비</h2> 
+    <p3 class = "p3">별점:★★★★★ <br><br>
+   부드러운 아보카도에 간장 한 방울, 와사비 살짝. <br>느끼함은 줄고 감칠맛은 폭발!
+  회 대신 아보카도 올린 <br>‘비건 초밥’ 느낌으로 먹으면 고급 일식 느낌이 나요. <br>
+  <small><b>상세설명:</b>부드럽고 고소한 아보카도의 결이 혀끝에서 천천히 녹아내린다.<br>
+짭조름한 간장이 기름진 맛을 잡아주며, 감칠맛을 한층 끌어올린다.<br>
+그 위에 와사비 한 점이 톡 쏘며 입안을 깔끔하게 정리해 준다.<br>
+느끼함은 전혀 없이, 오히려 신선한 해산물 초밥을 먹는 듯한 깔끔한 여운이 남는다.<br>
+입안에 퍼지는 향과 질감이 절묘하게 어우러져, 간단하지만 세련된 일식 한 접시 같다.</small>
+</p3>
+</div>
+
+<div class = "box4"><h3><a href = "foodcollabo1.html">아보카도</a></h3></div>
+<div class = "box5"><h3><a href = "foodcollabo2.html">딸기</a></h3></div>
+<div class = "box6"><h3><a href = "foodcollabo3.html">삽겹살</a></h3></div>
+<div class = "box7"><h3><a href = "foodcollabo4.html">라면</a></h3></div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<img src = "task/footage.png"  class="isolated">
+</body>
+</html>

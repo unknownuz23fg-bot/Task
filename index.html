@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container { /* 이미지위에 텍스트 위치 설정*/
+  position: relative; /*릴레이티브는 대충 내 기준 위치 대충 정해도 됨,앱솔루트는 정확한 위치 기재해줘야됨*/
+  text-align: center;
+  color: white;
+    }
+    
+.centered { /*이미지 위 텍스트가 가운데에 위치함*/
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+ }
+  .logo {
+  position: absolute;
+  top: 8px;
+  left: 20px;
+ }
+
+ 
+ p{
+ font-size:150px;
+ font-weight:500;
+ font-family:'Noto Sans HK Black'
+}
+h2 {
+  text-align:center;
+  font-size: 24px;
+  font-family:'Noto Sans HK Black'
+}
+.subtitle{
+  position:absolute;
+  left:160px;
+  font: size 80px;
+  font-family:'Noto Sans HK Black'
+  
+  
+}
+img{
+   border-radius: 20px;
+
+}
+.link{
+position:absolute;
+top: 8px;
+left: 1000px;
+}
+.link2{
+position:absolute;
+top: 8px;
+left: 1100px;
+
+}
+
+.link3{
+position:absolute;
+top: 8px;
+left: 1200px;
+
+}
+
+.link4{
+position:absolute;
+top: 8px;
+left: 1300px;
+
+}
+
+.link5{
+position:absolute;
+top: 8px;
+left: 1400px;
+
+}
+
+
+.box{                            /*div코드를 이용한 박스 클래스 하나를 만듦, 포지션 값을 앱솔루트로 줘서
+                                 정확한 위치값을 주고 크기와 래디우스 값을 줌 그리고 복사,*/
+position:absolute;
+  left: 160px;   
+  width: 380px;  
+  height: 500px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ .box2{
+position:absolute;
+  left: 560px;   
+  width: 380px;  
+  height: 500px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px; 
+  } 
+ .box3{
+position:absolute;
+  left: 960px;   
+  width: 380px;  
+  height: 500px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px;
+ 
+}
+.footer {
+  width: 100%;
+  text-align: center;
+  margin-top: 50px;
+}
+.footer img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+a {
+  color: inherit;           
+  text-decoration: none;    
+}
+ .isolated {
+  all: unset; /* 모든 상속, 브라우저 기본값 제거 */
+  position:absolute;
+  right:0px;
+  width:100%;
+ }
+  
+</style>
+<body>
+    <div class="container">
+  <img src ="task/foodSumnail.jpg"  style="width:100%;">
+
+  <div class="centered"><p>~懂味兒~</p></div>
+   <div class="logo"><b><a href='index.html'>🍙맛잘알</b>
+ 
+  </div>
+   <div class="link"><a href='map.html'><span title="상일동 맛집 지도!">상맛도</span></a></div>
+    <div class="link2"><a href='food.html'><span title="메뉴별 맛집 매장!">메맛매</span></a></div>
+     <div class="link3"><a href='recommand.html'><span title="메뉴별 맛집 매장!">제맛집</span></a></div>
+      <div class="link4"><a href='foodcollabo.html'><span title="메뉴별 맛집 매장!">식조합</span></a></div>
+       <div class="link5"><a href='tasteway.html'><span title="메뉴별 맛집 매장!">맛먹방</span></a></div>
+</div>
+<br>
+<br>
+<br>
+<h2>“우리 동네 맛, 우리가 제일 잘 알지. 맛잘알에서 확인하세요.”</h2> <!--카피문구-->
+<br>
+<br>
+<br>
+<div class = "container">
+  <img src = "task/siteexplain.jpg" style="width:1200px;"style="height:200px;">
+  <div class = "centered"><h3>사이트 설명글</h3>
+  <b><br>우리사이트는 상일동에 처음 방문한 분
+<br>오늘 뭐 먹을지 고민인 분, 색다르고 맛있는 <br>
+음식점을 찾는 분들에게 적합한 사이트 입니다<br>
+사이트를 둘러보며 여러분에 취향에 맞는
+맛집을 찾아보세요</b></div>
+  
+</div>
+<br>
+<br>
+<h2 class = "subtitle">사이트 이용 후기글</h2>
+
+<br>
+<br>
+<br>
+<br>
+
+<div>
+  <div class = "box"><img src = "task/review1.webp" width = "380px" height = "250">
+  </img><br><br>
+  <p2><b>닉네임:짱구가 가져간 맹구 짱돌 </b>
+    <br>
+    별점:★★★★☆
+  <br>
+  <br>
+  <small>맛잘알 사이트에서 추천해준 오므라이스 맛집에 다녀왔어요!<br>
+    오므라이스가 진짜 부드럽고 맛있어요,<br> 밥과 조화가 정말 환상적이었네요<br>
+    다 좋은데 채소가 많아서 살짝 아쉬웠지만 <br>그걸 감안해도 오므라이스 맛이 너무<br>
+    맛있어서 끝까지 다먹고 나왔어요! 
+  </small></p2>
+</div>
+
+  <div class = "box2"><img src = "task/review2.webp" width = "380px" height = "250">
+  </img><br><br><p2><b>닉네임:스바라시스시</b>
+  <br>
+  별점:★★★★★
+  <br>
+  <br>
+  <small>맛잘알 사이트 진짜 죽이무니다 맛잘알 사이트에서 <br>
+    추천한 스시집 갔다왔스무니다
+    <br>개맛있었스무니다, 가격도 괜찮고, <br>맛도 낫BAD!였쓰무니다
+    또 맛잘알 사이트에서 추천해준 <br>식조합대로 먹었더니 이거이거 완전 BEST! 
+    였쓰무니다 <br> 다음에도 꼭 애용하겠스무니다 맛잘알 사이트 고마워요우
+  </small>
+</p2></div>
+  <div class = "box3"><img src = "task/review3.webp" width = "380px" height = "250">
+  </img><br><br><p2><b>닉네임:스파게티 먹으면 몸이 습하겠티</b>
+  <br>
+별점:★★★★☆
+<br><br><small>맛잘알 사이트 정말 좋네요 스파게티에는 제가 일가견이 있는데<br>
+면의 익힘도 접시의 온도, 하나도 빠짐없이 <br>
+좋은 매장을 소개시켜줬어요<br>
+덕분에 오랜만에 만족스러운 식사를 할 수 있었네요<br>
+상일동에 이런 맛집이 있는지 몰랐어요<br>
+추천 감사합니다</small></p2></div>
+</div>
+<br>
+<br>
+<br>
+<img src = "task/foot.png">
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<img src = "task/footage.png"  class="isolated">
+</body>
+</html>

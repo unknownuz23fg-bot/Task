@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container { /* 이미지위에 텍스트 위치 설정*/
+  position: relative; /*릴레이티브는 대충 내 기준 위치 대충 정해도 됨,앱솔루트는 정확한 위치 기재해줘야됨*/
+  text-align: center;
+  color: white;
+    }
+    
+.centered { /*이미지 위 텍스트가 가운데에 위치함*/
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+ }
+  .logo {
+  position: absolute;
+  top: 8px;
+  left: 20px;
+ }
+
+ 
+ p{
+ font-size:150px;
+ font-weight:500;
+ font-family:'Noto Sans HK Black'
+}
+h2 {
+  text-align:center;
+  font-size: 24px;
+  font-family:'Noto Sans HK Black'
+}
+.subtitle{
+  position:absolute;
+  left:160px;
+  font: size 80px;
+  font-family:'Noto Sans HK Black'
+  
+  
+}
+img{
+   border-radius: 20px;
+
+}
+.link{
+position:absolute;
+top: 8px;
+left: 1000px;
+}
+.link2{
+position:absolute;
+top: 8px;
+left: 1100px;
+
+}
+
+.link3{
+position:absolute;
+top: 8px;
+left: 1200px;
+
+}
+
+.link4{
+position:absolute;
+top: 8px;
+left: 1300px;
+
+}
+
+.link5{
+position:absolute;
+top: 8px;
+left: 1400px;
+
+}
+
+
+.box{                            /*div코드를 이용한 박스 클래스 하나를 만듦, 포지션 값을 앱솔루트로 줘서
+                                 정확한 위치값을 주고 크기와 래디우스 값을 줌 그리고 복사,*/
+position:absolute;
+  left: 160px;   
+  width: 380px;  
+  height: 500px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ .box2{
+position:absolute;
+  top:1090px;
+  left:250px;  
+  width: 300px;  
+  height: 100px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px;
+  } 
+  .box21{
+position:absolute;
+  top:1090px;
+  left:650px;  
+  width: 300px;  
+  height: 100px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px;
+  } 
+     .box222{
+position:absolute;
+  top:1090px;
+  left:1050px;  
+  width: 300px;  
+  height: 100px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px;
+  } 
+ .box3{
+position:absolute;
+  top:900px;
+  left:700px;  
+  width: 500px;  
+  height: 150px;  
+  background-color: rgb(244, 244, 244);
+  opacity: 1;    
+  border-radius: 10px;
+ 
+}
+.footer {
+  width: 100%;
+  text-align: center;
+  margin-top: 50px;
+}
+.footer img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+a {
+  color: inherit;           
+  text-decoration: none;    
+}
+ .isolated {
+  all: unset; /* 모든 상속, 브라우저 기본값 제거 */
+  position:absolute;
+  right:px;
+  width:100%;
+ }
+.container2 video{
+border-radius: 20px;
+position:absolute;
+left:460px;
+} 
+.subtitle{
+  position:absolute;
+  top:700px;
+  left:500px;
+  text-align: center;
+}
+.mainimage{
+  position:absolute;
+  top:900px;
+  left:430px;
+}
+h3{
+  margin-left:20px;
+  font-size:20px;
+}
+.desc{
+font-size:17px;
+margin-left: 10px;
+}
+</style>
+<body>
+    <div class="container">
+  <img src ="task/foodSumnail.jpg"  style="width:100%;">
+
+  <div class="centered"><p>~懂味兒~</p></div>
+   <div class="logo"><b><a href='index.html'>🍙맛잘알</b>
+ 
+  </div>
+<div class="link"><a href='map.html'><span title="상일동 맛집 지도!">상맛도</span></a></div>
+    <div class="link2"><a href='food.html'><span title="메뉴별 맛집 매장!">메맛매</span></a></div>
+     <div class="link3"><a href='recommand.html'><span title="메뉴별 맛집 매장!">제맛집</span></a></div>
+      <div class="link4"><a href='foodcollabo.html'><span title="메뉴별 맛집 매장!">식조합</span></a></div>
+       <div class="link5"><a href='tasteway.html'><span title="메뉴별 맛집 매장!">맛먹방</span></a></div>
+</div>
+
+
+ <br>
+ <br>
+ <br>
+  <div class = "container2"><video src="task/ilsim.mp4" autoplay loop muted></video></div>
+<br>
+<br>
+<br>
+<div><h2 class = "subtitle">상일동 맛집 <b>" 일심 "</b><br>
+<small>"육회,연어를 좋아한다면 꼭 가봐야할 맛집 일심<br>
+고급스러움과 캐주얼함의 조화를 이루는 모던,깔끔 일식집 일심"</small></h2></div>
+<div><img src = "task/ilsim.png" weight = "300px" height = "150px" class = "mainimage"></div>
+<div class = "box3"><h3>일심 물회 - 25000원</h3><small class = "desc">
+신선한 물회의 톡쏘는 맛은 챙기고</small> <br><small class = "desc">생선 특유의 비린내도 안남25000원이 비싸다고 생각될수있지만</small>
+ <br><small class = "desc">그 모든걸 상쇄시키는 맛과 양</small>
+
+</div>
+<div class = "box2"><h4>모듬초밥-15000원</h4>
+<small >맛있는 모듬초밥 쩌리 초밥 없이 맛있는 초밥</small></div>
+<div class = "box21"><h4>연어사시미-26000원</h4>
+<small >느끼하지 않고 깔끔하고 맛있는 연어사시미</small></div>
+<div class = "box222"><h4>한우1++육회-27000원</h4>
+<small >거의 원가에 가까운 신선하고 맛있는 육회</small></div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<br>
+<img src = "task/footage.png"  class="isolated">
+</body>
+</html>

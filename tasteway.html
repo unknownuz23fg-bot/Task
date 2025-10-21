@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container { /* 이미지위에 텍스트 위치 설정*/
+  position: relative; /*릴레이티브는 대충 내 기준 위치 대충 정해도 됨,앱솔루트는 정확한 위치 기재해줘야됨*/
+  text-align: center;
+  color: white;
+    }
+    
+.centered { /*이미지 위 텍스트가 가운데에 위치함*/
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+ }
+  .logo {
+  position: absolute;
+  top: 8px;
+  left: 20px;
+ }
+
+ 
+ p{
+ font-size:150px;
+ font-weight:500;
+ font-family:'Noto Sans HK Black'
+}
+
+.subtitle{
+  position:absolute;
+  left:160px;
+  font: size 80px;
+  font-family:'Noto Sans HK Black'
+  
+  
+}
+img{
+   border-radius: 20px;
+
+}
+.link{
+position:absolute;
+top: 8px;
+left: 1000px;
+}
+.link2{
+position:absolute;
+top: 8px;
+left: 1100px;
+
+}
+
+.link3{
+position:absolute;
+top: 8px;
+left: 1200px;
+
+}
+
+.link4{
+position:absolute;
+top: 8px;
+left: 1300px;
+
+}
+
+.link5{
+position:absolute;
+top: 8px;
+left: 1400px;
+
+}
+
+
+.box{                            /*div코드를 이용한 박스 클래스 하나를 만듦, 포지션 값을 앱솔루트로 줘서
+                                 정확한 위치값을 주고 크기와 래디우스 값을 줌 그리고 복사,*/
+position:absolute;
+  left: 200px;   
+  width: 380px;  
+  height: 500px;  
+  background-color: rgb(255, 255, 255);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ .box2{
+position:absolute;
+  left: 200px;   
+  width: 1100px;  
+  height: 250px;  
+  background-color: rgb(255, 255, 255);
+  opacity: 1;    
+  border-radius: 10px; 
+  display: flex;
+  } 
+ .box3{
+position:absolute;
+  left: 0px;   
+  top:350px;
+  width: 1100px;  
+  height: 250px;  
+  background-color: rgb(255, 255, 255);
+  opacity: 1;    
+  border-radius: 10px;
+  display:flex;
+}
+.footer {
+  width: 100%;
+  text-align: center;
+  margin-top: 50px;
+}
+.footer img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+a {
+  color: inherit;           
+  text-decoration: none;    
+}
+.krfoodimg{
+ margin-right: 100px; 
+}
+.title{
+font-size:24px;
+
+}
+.p3{
+font-size:14px;
+margin-right:20px;
+}
+.box4{                           
+position:absolute;
+  left: 0px;   
+  top:350px;
+  width: 1100px;  
+  height: 250px;  
+  background-color: rgb(255, 255, 255);
+  opacity: 1;    
+  border-radius: 10px;
+  display:flex;
+ } 
+ 
+.box5{                           
+position:absolute;
+  left: 295px;
+  top: 300px;  
+  width: 200px;  
+  height: 65px;  
+  background-color: rgb(255, 255, 255);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ .box6{                           
+position:absolute;
+  left: 580px;
+  top: 300px;  
+  width: 200px;  
+  height: 65px;  
+  background-color: rgb(255, 255, 255);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ .box7{                           
+position:absolute;
+  left: 850px;
+  top: 300px;  
+  width: 200px;  
+  height: 65px;  
+  background-color: rgb(224, 224, 224);
+  opacity: 1;    
+  border-radius: 10px; 
+ } 
+ h3{
+ text-align:center;
+ font-size:20px;
+ 
+ }
+ .isolated {
+  all: unset; /* 모든 상속, 브라우저 기본값 제거 */
+  position:absolute;
+  right: -225px;
+  top:500px;
+  width:140%;
+ }
+</style>
+<body>
+    <div class="container">
+  <img src ="task/foodSumnail.jpg"  style="width:100%;">
+
+  <div class="centered"><p>~懂味兒~</p></div>
+   <div class="logo"><b><a href='index.html'>🍙맛잘알</b>
+ 
+  </div>
+  <div class="link"><a href='map.html'><span title="상일동 맛집 지도!">상맛도</span></a></div>
+    <div class="link2"><a href='food.html'><span title="메뉴별 맛집 매장!">메맛매</span></a></div>
+     <div class="link3"><a href='recommand.html'><span title="메뉴별 맛집 매장!">제맛집</span></a></div>
+      <div class="link4"><a href='foodcollabo.html'><span title="메뉴별 맛집 매장!">식조합</span></a></div>
+       <div class="link5"><a href='tasteway.html'><span title="메뉴별 맛집 매장!">맛먹방</span></a></div>
+</div>
+<div><br><br><div class = "box2"><h2>음식 맛있게먹는법</h2></div><br><br><br><br>
+<div class = "box2"><img src = "task/hungry.png" width = "250px"  height = "250px "class = "krfoodimg">
+    <div clss = "title"><h2>공복을 예술로 즐기기</h2> 
+    <p3 class = "p3">난이도:★★★★★ <br><br>
+하루 종일 아무것도 먹지 않고 기다리면, 단순한 밥 한 공기도 축제처럼 느껴진다.<br>
+배고픔이 쌓일수록 감각이 예민해지고, 미각은 그 어느 때보다 섬세해진다.<br>
+첫 한입이 입안에 닿는 순간, 세상이 멈춘 듯한 행복이 밀려온다.<br>
+공복은 단순한 배고픔이 아니라, 맛을 극대화하는 최고의 조미료다.<br>
+</div>
+<br>
+<br>
+<br>
+
+<div class = "box3"><img src = "task/Exercise.png" width = "250px"  height = "250px "class = "krfoodimg">
+    <div clss = "title"><h2>운동 후 보상식 타이밍</h2> 
+    <p3 class = "p3">난이도:★★★★<br><br>
+    운동으로 온몸의 에너지를 쏟아낸 뒤 먹는 음식은 감동 그 자체다.<br>
+    지친 근육이 소금기와 탄수화물을 갈망하는 그 순간, 한입이 전율처럼 다가온다.<br>
+    물 한 모금조차 보약처럼 느껴지고, 음식의 풍미는 배로 살아난다.<br>
+    열심히 움직인 만큼, 먹는 행위가 ‘보상’이자 ‘완성’으로 변한다.<br>
+</p3>
+</div>
+<div class = "box4"><img src = "task/Sensitive.png" width = "250px"  height = "250px "class = "krfoodimg">
+    <div clss = "title"><h2>감각 몰입식사법</h2> 
+    <p3 class = "p3">난이도:★★★★★★★★★★ <br><br>
+  식탁에 앉기 전, 휴대폰을 멀리 두고 오롯이 음식에 집중해보자.<br>
+  씹히는 소리, 향, 온도, 질감 하나하나를 천천히 느끼면 새로운 세계가 열린다.<br>
+  눈으로 색을 보고, 귀로 소리를 듣고, 코로 냄새를 들이마시는 과정이 하나의 의식이 된다.<br>
+  그때 비로소 ‘먹는 것’이 단순한 생존이 아닌 예술이 된다.<br>
+</p3>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<img src = "task/footage.png"  class="isolated">
+</body>
+</html>
